@@ -1,0 +1,73 @@
+:root {
+    --primary-green: #65a30d;
+    --light-green-bg: #f7fee7;
+    --dark-text: #333;
+    --light-text: #666;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-text);
+}
+
+.navbar-brand img {
+    max-height: 40px;
+}
+
+.nav-link {
+    color: var(--dark-text);
+    font-weight: 500;
+}
+
+.nav-link.active, .nav-link:hover {
+    color: var(--primary-green);
+}
+
+.btn-success {
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+    border-radius: 50rem;
+    padding: 0.5rem 1.5rem;
+}
+
+.about-us {
+    background-color: var(--light-green-bg);
+    border-bottom-left-radius: 50% 20%;
+    border-bottom-right-radius: 50% 20%;
+    padding: 4rem 0;
+}
+
+.about-us h1 {
+    color: var(--primary-green);
+    font-weight: 700;
+}
+
+.about-us p {
+    color: var(--light-text);
+}
+
+h2 {
+    font-weight: 700;
+}
+
+.text-success {
+    color: var(--primary-green) !important;
+}
+
+footer {
+    background-color: #1e293b;
+}
+
+footer h5 {
+    color: var(--primary-green);
+}
+
+.footer-link {
+    color: white;
+    text-decoration: none;
+}
+
+.social-icon {
+    font-size: 23px;
+    color: white;
+}
